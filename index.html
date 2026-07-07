@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pertama Saya</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 120px;
+        }
+
+        h1 {
+            color: white;
+            font-size: 50px;
+        }
+
+        p {
+            color: white;
+            font-size: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            background-color: white;
+            color: #333;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Halo Dunia 👋</h1>
+        <p>Ini website sederhana pertama saya</p>
+
+        <button onclick="tampilkanPesan()">
+            Klik Saya
+        </button>
+    </div>
+
+    <script>
+        function tampilkanPesan() {
+            alert("Selamat! Website berhasil dijalankan 🎉");
+        }
+    </script>
+
+</body>
+</html>
